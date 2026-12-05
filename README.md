@@ -1,12 +1,12 @@
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Hi+there+👋%2C+I'm+Farhana+Khatun;Executive+Officer+%26+HR+at+UpToTechSyl;Web+Designer+%26+Developer;Passionate+about+MERN+stack+development" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Hi+there+👋%2C+I'm+Farhana+Khatun;Executive+Officer+%26+HR+at+UpToTechSyl;Full-Stack+MERN+Web+Developer;Building+modern+%26+responsive+web+apps" alt="Typing SVG" />
   </a>
 </p>
 
-- 💼 **Executive Officer & HR** at [uptotechsyl.com](https://uptotechsyl.com)
-- 💻 **Web Designer & Developer** 
-- 🚀 Passionate about MERN stack development and building amazing web applications.
+- 💼 **Executive Officer & HR** at [UpToTechSyl](https://uptotechsyl.com)
+- 💻 **Full-Stack MERN Web Developer & Designer**
+- 🚀 Passionate about building responsive, scalable, and user-friendly web applications.
 
 ---
 
@@ -46,28 +46,32 @@
 
 ---
 
-### 🚀 Featured Project
+### 🚀 Featured Projects & Live Websites
 
-#### 🛒 **Zaman Traders (Backend & Database Server)**
-An e-commerce and trading backend server built to manage data securely.
-- **Tech Used:** Node.js, Express.js, MongoDB, Mongoose, Dotenv, CORS.
-- **Highlights:** Successfully configured RESTful architecture, secure environment management, and stable MongoDB Atlas cluster connection.
+- 🌐 **Personal Portfolio:** [farhanacom.vercel.app](https://farhanacom.vercel.app/) — Showcasing full-stack web development projects, skills, and experience.
+- 🛒 **Zaman Traders (`zamantradersbd.com`):** [www.zamantradersbd.com](https://www.zamantradersbd.com/) — Full-stack export & trading platform built with React, Tailwind CSS, Node.js, Express.js, and MongoDB, featuring RESTful architecture and MongoDB Atlas integration.
+- 🩺 **Dr. Nurjahan Mukti (`drnurjahanmukti.com`):** [www.drnurjahanmukti.com](https://www.drnurjahanmukti.com/) — Official medical consultant website built with modern web technologies and responsive UI.
 
 ---
 
-### 🌐 Connect with my work
+### 🌐 Connect with My Work
 <a href="https://farhanacom.vercel.app/" target="_blank">
   <img src="https://img.shields.io/badge/Portfolio-Website-blue?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="https://www.zamantradersbd.com/" target="_blank">
+  <img src="https://img.shields.io/badge/Zaman_Traders-Live_Site-0D9488?style=for-the-badge&logo=vercel&logoColor=white" alt="Zaman Traders"/>
+</a>
+<a href="https://www.drnurjahanmukti.com/" target="_blank">
+  <img src="https://img.shields.io/badge/Dr._Nurjahan_Mukti-Live_Site-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Dr. Nurjahan Mukti"/>
 </a>
 
 ---
 
-### 📱 Connect with me
+### 📱 Connect with Me
 - <a href="https://www.linkedin.com/in/farhana-khatun-828691405" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> **[Farhana Khatun](https://www.linkedin.com/in/farhana-khatun-828691405)**
 - <a href="https://www.facebook.com/share/1CtqsccguM/" target="_blank"><img src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=flat&logo=facebook&logoColor=white" alt="Facebook"/></a> **[Farhana Tania](https://www.facebook.com/share/1CtqsccguM/)**
 - <a href="https://wa.me/8801759945057" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-%2325D366.svg?style=flat&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a> **[01759945057](https://wa.me/8801759945057)**
 
----
 ---
 
 ### 🎓 Certifications
@@ -77,5 +81,6 @@ An e-commerce and trading backend server built to manage data securely.
 <img src="ostad-full-stack-certificate.jpg.jpeg" alt="Ostad Full Stack Web Development Certificate" width="700"/>
 
 ---
+
 ### ⚡ Fun Fact
 > "Always learning, building, and growing."
