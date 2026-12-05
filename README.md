@@ -48,7 +48,7 @@
 
 ### 🚀 Featured Project
 
-#### 🛒 **Jahan Traders (Backend & Database Server)**
+#### 🛒 **Zaman Traders (Backend & Database Server)**
 An e-commerce and trading backend server built to manage data securely.
 - **Tech Used:** Node.js, Express.js, MongoDB, Mongoose, Dotenv, CORS.
 - **Highlights:** Successfully configured RESTful architecture, secure environment management, and stable MongoDB Atlas cluster connection.
