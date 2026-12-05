@@ -56,7 +56,7 @@ An e-commerce and trading backend server built to manage data securely.
 ---
 
 ### 🌐 Connect with my work
-<a href="https://farhana-khatun.vercel.app/" target="_blank">
+<a href="https://farhanacom.vercel.app/" target="_blank">
   <img src="https://img.shields.io/badge/Portfolio-Website-blue?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
 </a>
 
